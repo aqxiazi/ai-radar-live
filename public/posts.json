@@ -1,5 +1,85 @@
 [
   {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "date": "2026-11-29",
+    "category": "资讯",
+    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "date": "2026-11-29",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50684400)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.attentionshoppers.net/"
+  },
+  {
+    "title": "Beating Floating Point at Its Own Game",
+    "date": "2026-11-29",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50685334)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+  },
+  {
+    "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+    "date": "2026-11-29",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"
+  },
+  {
+    "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+    "date": "2026-11-29",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://github.com/ccygod/evolving-profile"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "date": "2026-11-29",
+    "category": "资讯",
+    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+    "title": "Optimizing Rustc&#x27;s next trait solver",
+    "date": "2026-11-29",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50641990)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver"
+  },
+  {
+    "title": "PocketBase has moved off GitHub",
+    "date": "2026-11-29",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50682659)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/pocketbase/pocketbase/issues/7872"
+  },
+  {
+    "title": "Sakana AIs CEO says its homegrown models are about more than Japans national security",
+    "date": "2026-11-29",
+    "category": "资讯",
+    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  },
+  {
+    "title": "Show HN",
+    "date": "2026-11-29",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://calyban.com/"
+  },
+  {
     "title": "Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster",
     "date": "2026-11-28",
     "category": "热门",
