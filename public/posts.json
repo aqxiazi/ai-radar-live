@@ -1,5 +1,85 @@
 [
   {
+    "title": "Acorn – earn money running AI jobs on your Mac",
+    "date": "2026-11-30",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://acorncompute.com/"
+  },
+  {
+    "title": "Claude and I found a dwarf planet candidate",
+    "date": "2026-11-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50693649)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "date": "2026-11-30",
+    "category": "资讯",
+    "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+    "title": "Post-quantum encryption adoption",
+    "date": "2026-11-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50693569)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://radar.cloudflare.com/post-quantum"
+  },
+  {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "date": "2026-11-30",
+    "category": "资讯",
+    "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+  },
+  {
+    "title": "Show HN",
+    "date": "2026-11-30",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://mingent.org/"
+  },
+  {
+    "title": "Sudoku&#x27;s Hidden Rule",
+    "date": "2026-11-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50695539)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+  },
+  {
+    "title": "The state of Rust allocators in 2026",
+    "date": "2026-11-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50676130)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "date": "2026-11-30",
+    "category": "资讯",
+    "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  },
+  {
+    "title": "Winning Comma AI's PCB Golf Contest",
+    "date": "2026-11-30",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://anasmalas.com/7999/"
+  },
+  {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "date": "2026-11-29",
     "category": "资讯",
