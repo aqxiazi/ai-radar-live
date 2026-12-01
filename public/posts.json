@@ -1,5 +1,93 @@
 [
   {
+    "title": "Advent of Code 2026",
+    "date": "2026-12-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50714945)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://adventofcode.com/2026"
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "date": "2026-12-01",
+    "category": "资讯",
+    "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first t...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+    "title": "Behind the lines in Britain's new AI datacentres battle [video]",
+    "date": "2026-12-01",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.youtube.com/watch?v=pQtPwzUPWE8"
+  },
+  {
+    "title": "Bob&#x27;s Company",
+    "date": "2026-12-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50712373)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://lucumr.pocoo.org/2026/11/28/bob/"
+  },
+  {
+    "title": "Deletion errors in AI dictation cleanup",
+    "date": "2026-12-01",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.noteowl.ai/research/dictation-word-loss"
+  },
+  {
+    "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple&#x27;s top ad",
+    "date": "2026-12-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50714812)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+  },
+  {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "date": "2026-12-01",
+    "category": "资讯",
+    "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with ...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "date": "2026-12-01",
+    "category": "资讯",
+    "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationsh...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+  },
+  {
+    "title": "India leads Sokets $27M round after VCs balked at its AI model ambitions",
+    "date": "2026-12-01",
+    "category": "资讯",
+    "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+  },
+  {
+    "title": "Mathematicians astounded by AI and human-written proofs of Riemann Hypothesis",
+    "date": "2026-12-01",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.nature.com/articles/d41586-026-03812-7"
+  },
+  {
+    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+    "date": "2026-12-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50715275)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://hugo0.com/micromorts"
+  },
+  {
     "title": "Acorn – earn money running AI jobs on your Mac",
     "date": "2026-11-30",
     "category": "AI",
