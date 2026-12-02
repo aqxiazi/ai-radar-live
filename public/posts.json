@@ -1,5 +1,101 @@
 [
   {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "date": "2026-12-02",
+    "category": "资讯",
+    "description": "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right cont...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+  },
+  {
+    "title": "Amber Eye",
+    "date": "2026-12-02",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50733552)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://8e9f.github.io/amber_eye/"
+  },
+  {
+    "title": "Apple honors Warren Buffett on their homepage",
+    "date": "2026-12-02",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50732263)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.apple.com"
+  },
+  {
+    "title": "Bernie Sanders declares AI a national emergency and calls upon Congress to prevent a catastrophe for humanity",
+    "date": "2026-12-02",
+    "category": "资讯",
+    "description": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+  },
+  {
+    "title": "Meta Nears Deal to Lease AI Chips from Google-Blackstone Venture",
+    "date": "2026-12-02",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture"
+  },
+  {
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "date": "2026-12-02",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50730738)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word",
+    "date": "2026-12-02",
+    "category": "资讯",
+    "description": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reins...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+  },
+  {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "date": "2026-12-02",
+    "category": "资讯",
+    "description": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  {
+    "title": "Show HN",
+    "date": "2026-12-02",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://github.com/aws-samples/sample-incident-response-agent"
+  },
+  {
+    "title": "Smuggling, leasing and stockpiling",
+    "date": "2026-12-02",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
+  },
+  {
+    "title": "The end of freelance web development",
+    "date": "2026-12-02",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50732864)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+  },
+  {
+    "title": "What to Make of the NSA Advisory",
+    "date": "2026-12-02",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50734452)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://words.filippo.io/nsa-advisory/"
+  },
+  {
     "title": "Advent of Code 2026",
     "date": "2026-12-01",
     "category": "热门",
