@@ -1,6 +1,6 @@
 ---
 title: "NixOS 26.11"
-date: 2026-12-03
+date: 2026-12-04
 category: "热门"
 description: "[Comments](https://news.ycombinator.com/item?id=50751083)..."
 source: "HackerNews Top"
