@@ -1,11 +1,91 @@
 [
   {
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "date": "2026-12-05",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50770393)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://bspicesim.com/"
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "date": "2026-12-05",
+    "category": "资讯",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "date": "2026-12-05",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50768834)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://echo.ls/dots-cwc/"
+  },
+  {
+    "title": "OpenAI",
+    "date": "2026-12-05",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50769342)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  {
+    "title": "OpenAIs annualized revenue reportedly hovers at $50B",
+    "date": "2026-12-05",
+    "category": "资讯",
+    "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue ma...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "date": "2026-12-05",
+    "category": "资讯",
+    "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "date": "2026-12-05",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50770294)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+  },
+  {
+    "title": "An OS with no threads",
+    "date": "2026-12-04",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50758542)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.timdbg.com/posts/dbgos-actor-model/"
+  },
+  {
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "date": "2026-12-04",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50758376)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+  },
+  {
     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "date": "2026-12-04",
     "category": "资讯",
     "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal ...",
     "source": "TechCrunch AI",
     "affiliateLink": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "date": "2026-12-04",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50756729)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
   },
   {
     "title": "macOS 27.3",
