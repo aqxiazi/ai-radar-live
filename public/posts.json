@@ -1,5 +1,85 @@
 [
   {
+    "title": "Apple can beat instinct and muse at the personal AI agents game",
+    "date": "2026-12-06",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.notespink.com"
+  },
+  {
+    "title": "Botcafe",
+    "date": "2026-12-06",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://botcafe.dev/"
+  },
+  {
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "date": "2026-12-06",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50780204)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+  },
+  {
+    "title": "Godot Bench",
+    "date": "2026-12-06",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://ziva.sh/docs/best-free-ai-models-for-godot"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "date": "2026-12-06",
+    "category": "资讯",
+    "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "date": "2026-12-06",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50775641)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+    "title": "MAI Transcribe 2.5",
+    "date": "2026-12-06",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50780836)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://microsoft.ai/news/mai-transcribe-2-5/"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "date": "2026-12-06",
+    "category": "资讯",
+    "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "title": "OpenSSH adds support for composite ML-DSA 87 &#x2F; ECDSA p384",
+    "date": "2026-12-06",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50781297)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "date": "2026-12-06",
+    "category": "资讯",
+    "description": "YouTube stopped short of removing or fully demonetizing AI-generated music....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
     "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
     "date": "2026-12-05",
     "category": "热门",
