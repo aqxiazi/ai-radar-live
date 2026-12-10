@@ -1,5 +1,85 @@
 [
   {
+    "title": "After Fueling a Rent Surge, AI Giants Put $200M Toward San Francisco",
+    "date": "2026-12-10",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61"
+  },
+  {
+    "title": "Character.ai Wants to Sell User Chats to the Highest Bidder",
+    "date": "2026-12-10",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664"
+  },
+  {
+    "title": "Cloudflare&#x27;s forced withdrawal of 1.1.1.1 from Belgium",
+    "date": "2026-12-10",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50836021)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  {
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "date": "2026-12-10",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50836606)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://maccus.fr/en/theta-danish-social-network/"
+  },
+  {
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "date": "2026-12-10",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50837118)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "date": "2026-12-10",
+    "category": "资讯",
+    "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "date": "2026-12-10",
+    "category": "资讯",
+    "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud ...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+  },
+  {
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "date": "2026-12-10",
+    "category": "资讯",
+    "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
+  {
+    "title": "Qwen-SVG",
+    "date": "2026-12-10",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50837516)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  {
+    "title": "The Morning Risk Elizabeth Warren Sets Her Regulatory Sights on Big AI",
+    "date": "2026-12-10",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3"
+  },
+  {
     "title": "Anneal – Formal verification for Rust programs in Lean 4",
     "date": "2026-12-09",
     "category": "热门",
