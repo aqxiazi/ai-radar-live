@@ -1,5 +1,85 @@
 [
   {
+    "title": "Ask HN",
+    "date": "2026-12-13",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50872798)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://news.ycombinator.com/item?id=50872798"
+  },
+  {
+    "title": "Disappearing White Christmas",
+    "date": "2026-12-13",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50874752)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.adriankrebs.ch/blog/white-christmas/"
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "date": "2026-12-13",
+    "category": "资讯",
+    "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures i...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "date": "2026-12-13",
+    "category": "资讯",
+    "description": "The news is ostensibly unrelated to accusations about Mercor's business in China....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "title": "I found re-used images in Alzheimer&#x27;s papers",
+    "date": "2026-12-13",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50870018)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://science.caseyhandmer.com/alzheimers/"
+  },
+  {
+    "title": "Memory safe C and C++, checked at compile time",
+    "date": "2026-12-13",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50873078)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://safe-c-project.github.io/"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "date": "2026-12-13",
+    "category": "资讯",
+    "description": "OpenAI reportedly missed most of its revenue targets in November....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+    "title": "Paintings, Creative Destruction and Generative AI",
+    "date": "2026-12-13",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.datagubbe.se/aisludge/"
+  },
+  {
+    "title": "Show HN",
+    "date": "2026-12-13",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"
+  },
+  {
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "date": "2026-12-13",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+  },
+  {
     "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
     "date": "2026-12-12",
     "category": "热门",
