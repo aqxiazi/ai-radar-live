@@ -1,5 +1,85 @@
 [
   {
+    "title": "AI uncovers hidden Ozempic side effects in 400k Reddit posts",
+    "date": "2026-12-15",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm"
+  },
+  {
+    "title": "Ask HN",
+    "date": "2026-12-15",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50906074)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://news.ycombinator.com/item?id=50906074"
+  },
+  {
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "date": "2026-12-15",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50907779)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/rfgplk/fibmalloc"
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "date": "2026-12-15",
+    "category": "资讯",
+    "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+  },
+  {
+    "title": "Has it become harder to think in a tech job b4 being told to use AI?",
+    "date": "2026-12-15",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://news.ycombinator.com/item?id=50908432"
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "date": "2026-12-15",
+    "category": "资讯",
+    "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-contro...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "date": "2026-12-15",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50906571)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://github.com/lostfnm/hotd0g"
+  },
+  {
+    "title": "Show HN",
+    "date": "2026-12-15",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://github.com/tautvilas/purr"
+  },
+  {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "date": "2026-12-15",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50906767)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://jo3-l.dev/posts/chonky-sdk/"
+  },
+  {
+    "title": "UKs CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "date": "2026-12-15",
+    "category": "资讯",
+    "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  {
     "title": "Advent of NT4",
     "date": "2026-12-14",
     "category": "热门",
