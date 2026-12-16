@@ -1,6 +1,6 @@
 ---
 title: "Researcher releases iOS zero-day after no response from Apple"
-date: 2026-12-15
+date: 2026-12-16
 category: "热门"
 description: "[Comments](https://news.ycombinator.com/item?id=50906571)..."
 source: "HackerNews Top"
