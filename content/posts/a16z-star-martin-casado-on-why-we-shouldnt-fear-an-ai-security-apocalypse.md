@@ -1,6 +1,6 @@
 ---
 title: "a16z star Martin Casado on why we shouldnt fear an AI security apocalypse"
-date: 2026-12-19
+date: 2026-12-20
 category: "资讯"
 description: "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scar..."
 source: "TechCrunch AI"
