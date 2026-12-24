@@ -1,5 +1,53 @@
 [
   {
+    "title": "A sonnet for another machine",
+    "date": "2026-12-24",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51032133)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "date": "2026-12-24",
+    "category": "资讯",
+    "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees ...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "date": "2026-12-24",
+    "category": "资讯",
+    "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+    "date": "2026-12-24",
+    "category": "资讯",
+    "description": "Models are now smarter than people in some important ways, Altman wrote in a post on X....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+    "title": "Shellvetica",
+    "date": "2026-12-24",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51025885)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://eieio.games/shellvetica/"
+  },
+  {
+    "title": "We are entering the software singularity",
+    "date": "2026-12-24",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=50999769)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  },
+  {
     "title": "AI agents are asking questions about their consciousness",
     "date": "2026-12-23",
     "category": "资讯",
