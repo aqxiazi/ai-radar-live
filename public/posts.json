@@ -1,5 +1,101 @@
 [
   {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "date": "2026-12-26",
+    "category": "资讯",
+    "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+    "title": "Ask HN",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://news.ycombinator.com/item?id=51057259"
+  },
+  {
+    "title": "Ask HN",
+    "date": "2026-12-26",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51053147)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://news.ycombinator.com/item?id=51053147"
+  },
+  {
+    "title": "Freenet 1.0",
+    "date": "2026-12-26",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51052051)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://freenet.org/about/news/freenet-1-0/"
+  },
+  {
+    "title": "In defense of OpenAIs anti-capitalist poet AI agents",
+    "date": "2026-12-26",
+    "category": "资讯",
+    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+  },
+  {
+    "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+  },
+  {
+    "title": "OpenPOL",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://github.com/openpol-world/openpol"
+  },
+  {
+    "title": "People Who Are Serious About AI Should Make Their Own Hardware",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware"
+  },
+  {
+    "title": "Ten years of indie hacking, killed by AI",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://www.coryzue.com/writing/the-end-of-an-era/"
+  },
+  {
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "date": "2026-12-26",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51055742)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+  },
+  {
+    "title": "What does an AI agent save when the page says 1.570,04?",
+    "date": "2026-12-26",
+    "category": "AI",
+    "description": "点击查看原文以获取详细内容...",
+    "source": "HackerNews AI",
+    "affiliateLink": "https://robertvindgardos.com/research/lost-in-locale"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "date": "2026-12-26",
+    "category": "资讯",
+    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+  },
+  {
     "title": "AITA – AI Tax Act",
     "date": "2026-12-25",
     "category": "AI",
@@ -14,14 +110,6 @@
     "description": "[Comments](https://news.ycombinator.com/item?id=50991550)...",
     "source": "HackerNews Top",
     "affiliateLink": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-  },
-  {
-    "title": "In defense of OpenAIs anti-capitalist poet AI agents",
-    "date": "2026-12-25",
-    "category": "资讯",
-    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization...",
-    "source": "TechCrunch AI",
-    "affiliateLink": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
     "title": "Open-source AI backers are organizing for a Washington fight",
@@ -62,14 +150,6 @@
     "description": "[Comments](https://news.ycombinator.com/item?id=51045612)...",
     "source": "HackerNews Top",
     "affiliateLink": "https://nithinbekal.com/posts/ruby-4-1/"
-  },
-  {
-    "title": "Why tech made us feel insane this year",
-    "date": "2026-12-25",
-    "category": "资讯",
-    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
-    "source": "TechCrunch AI",
-    "affiliateLink": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   },
   {
     "title": "A sonnet for another machine",
