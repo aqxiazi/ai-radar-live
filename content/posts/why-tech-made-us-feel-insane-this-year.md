@@ -1,6 +1,6 @@
 ---
 title: "Why tech made us feel insane this year"
-date: 2026-12-25
+date: 2026-12-26
 category: "资讯"
 description: "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline...."
 source: "TechCrunch AI"

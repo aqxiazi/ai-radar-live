@@ -1,6 +1,6 @@
 ---
 title: "In defense of OpenAIs anti-capitalist poet AI agents"
-date: 2026-12-25
+date: 2026-12-26
 category: "资讯"
 description: "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization..."
 source: "TechCrunch AI"
