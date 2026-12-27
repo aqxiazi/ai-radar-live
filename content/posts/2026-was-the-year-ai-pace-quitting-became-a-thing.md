@@ -1,6 +1,6 @@
 ---
 title: "2026 was the year AI pace-quitting became a thing"
-date: 2026-12-26
+date: 2026-12-27
 category: "资讯"
 description: "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that..."
 source: "TechCrunch AI"
