@@ -1,5 +1,61 @@
 [
   {
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "date": "2026-12-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51109070)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://wakefield.co/research/glibc-local-privilege-escalation"
+  },
+  {
+    "title": "Ask HN",
+    "date": "2026-12-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51109767)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+    "title": "I Can&#x27;t Afford to Quit Facebook",
+    "date": "2026-12-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51114340)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "date": "2026-12-30",
+    "category": "资讯",
+    "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "title": "Unauthorized exfiltration from a testing environment",
+    "date": "2026-12-30",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51104011)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+    "title": "We dug, we pestered, we published",
+    "date": "2026-12-30",
+    "category": "资讯",
+    "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "date": "2026-12-30",
+    "category": "资讯",
+    "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive...",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
     "title": "AIs gift to workers in 2027 could be more security holes to patch",
     "date": "2026-12-29",
     "category": "资讯",
