@@ -1,6 +1,6 @@
 ---
 title: "We dug, we pestered, we published: our favorite scoops of 2026"
-date: 2026-12-30
+date: 2026-12-31
 category: "资讯"
 description: "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech...."
 source: "TechCrunch AI"

@@ -1,6 +1,6 @@
 ---
 title: "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
-date: 2026-12-30
+date: 2026-12-31
 category: "资讯"
 description: "If you think anything is private anymore, ask Alexandr Wang how his day is going...."
 source: "TechCrunch AI"
