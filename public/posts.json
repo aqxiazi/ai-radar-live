@@ -1,19 +1,67 @@
 [
   {
+    "title": "AI is coming up with math that even experts find strange",
+    "date": "2027-01-01",
+    "category": "资讯",
+    "description": "AI may be coming up with ideas of its own now, including a strange new kind of math....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+    "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+    "date": "2027-01-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51133319)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "date": "2027-01-01",
+    "category": "资讯",
+    "description": "Here's what you need to do to get those pesky write with Gemini pop-ups to go away....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  },
+  {
+    "title": "River-1-Base",
+    "date": "2027-01-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51136885)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://river.ai/river-1-base"
+  },
+  {
+    "title": "The AI graveyard",
+    "date": "2027-01-01",
+    "category": "资讯",
+    "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, here's a look at the AI projects that shut down or missed expectations....",
+    "source": "TechCrunch AI",
+    "affiliateLink": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
+    "title": "The Joy of Kintsugi",
+    "date": "2027-01-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51142878)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://www.autodidacts.io/the-joy-of-kintsugi/"
+  },
+  {
+    "title": "The Last Shelf – A Project to Decentralize Anna&#x27;s Archive",
+    "date": "2027-01-01",
+    "category": "热门",
+    "description": "[Comments](https://news.ycombinator.com/item?id=51137492)...",
+    "source": "HackerNews Top",
+    "affiliateLink": "https://thelastshelf.org/"
+  },
+  {
     "title": "Computer, Please",
     "date": "2026-12-31",
     "category": "热门",
     "description": "[Comments](https://news.ycombinator.com/item?id=51127216)...",
     "source": "HackerNews Top",
     "affiliateLink": "https://computerplease.dev/"
-  },
-  {
-    "title": "How to get the AI pop-ups in your Google Docs to go away",
-    "date": "2026-12-31",
-    "category": "资讯",
-    "description": "Here's what you need to do to get those pesky write with Gemini pop-ups to go away....",
-    "source": "TechCrunch AI",
-    "affiliateLink": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
   },
   {
     "title": "Ladybird is now available for Windows",
@@ -3174,14 +3222,6 @@
     "description": "[Comments](https://news.ycombinator.com/item?id=50500963)...",
     "source": "HackerNews Top",
     "affiliateLink": "https://www.spacex.com/launches/starship-flight-15"
-  },
-  {
-    "title": "The AI graveyard",
-    "date": "2026-11-15",
-    "category": "资讯",
-    "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy super app launch, here's a look at the AI projects that shut down or missed expectations....",
-    "source": "TechCrunch AI",
-    "affiliateLink": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
   },
   {
     "title": "Where was Nvidias security team?",
