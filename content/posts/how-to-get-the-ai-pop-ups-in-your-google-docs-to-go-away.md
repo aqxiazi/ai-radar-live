@@ -1,6 +1,6 @@
 ---
 title: "How to get the AI pop-ups in your Google Docs to go away"
-date: 2026-12-31
+date: 2027-01-01
 category: "资讯"
 description: "Here's what you need to do to get those pesky write with Gemini pop-ups to go away...."
 source: "TechCrunch AI"
