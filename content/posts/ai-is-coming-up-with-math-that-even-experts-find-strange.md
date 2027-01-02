@@ -1,6 +1,6 @@
 ---
 title: "AI is coming up with math that even experts find strange"
-date: 2027-01-01
+date: 2027-01-02
 category: "资讯"
 description: "AI may be coming up with ideas of its own now, including a strange new kind of math...."
 source: "TechCrunch AI"
